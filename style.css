@@ -1,0 +1,48 @@
+.alinhamento{
+    border: dotted 25px #ffff00;
+    padding: 15px 25px;
+    background-color: #00ffff;
+    display: inline-flex;
+
+}
+
+.preto{
+    height: 300px;
+    width: 300px;
+    border: solid 2px #0000ff;
+    background-color: #000000;
+
+}
+
+.branco{
+    height: 300px;
+    width: 300px;
+    border: solid 2px #0000ff;
+    background-color: #ffffff;
+
+}
+
+.vermelho{
+    height: 300px;
+    width: 300px;
+    border: solid 2px #0000ff;
+    background-color: #ff0000;
+
+}
+
+.verde{
+    height: 300px;
+    width: 300px;
+    border: solid 2px #0000ff;
+    background-color: #00ff00;
+
+}
+
+h1{
+    text-align: center;
+    text-decoration: underline;
+    letter-spacing: 2px;
+    font-size: 45px;
+    font-family: sans-serif;
+    
+}
